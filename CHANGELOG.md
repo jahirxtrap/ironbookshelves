@@ -1,1 +1,1 @@
-- Updated config lib
+- Updated dependencies
