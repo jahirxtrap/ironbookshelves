@@ -14,7 +14,7 @@
     "id": "ironbookshelves:bronze_bookshelf",
     "count": 1
   },
-  "conditions": [
+  "neoforge:conditions": [
     {
       "type": "neoforge:not",
       "value": {
