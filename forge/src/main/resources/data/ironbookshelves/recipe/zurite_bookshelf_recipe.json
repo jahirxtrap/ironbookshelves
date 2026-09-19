@@ -14,10 +14,8 @@
     "id": "ironbookshelves:zurite_bookshelf",
     "count": 1
   },
-  "conditions": [
-    {
-      "type": "forge:mod_loaded",
-      "modid": "kuromaterials"
-    }
-  ]
+  "forge:condition": {
+    "type": "forge:mod_loaded",
+    "modid": "kuromaterials"
+  }
 }
